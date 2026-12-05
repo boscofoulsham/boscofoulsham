@@ -1,5 +1,7 @@
 hi, i'm bosco. i build small open-source tools for ai coding agents, for the problems i keep hitting when i hand real work to claude code, codex and cursor.
 
+new this week, my own agent stack: [mcp-commonplace](https://github.com/boscofoulsham/mcp-commonplace) gives every ai agent i use one shared memory (a remote mcp server on cloudflare workers), and [markscheme](https://github.com/boscofoulsham/markscheme) runs the eval loops that score their work against real outcomes.
+
 every tool ships through a verification loop: independent review rounds, clean-room installs and mutation tests, repeated until no serious findings are left.
 
 | tool | what it does | try it |
