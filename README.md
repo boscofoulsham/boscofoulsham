@@ -1,6 +1,10 @@
 hi, i'm bosco. i build small open-source tools for ai coding agents, for the problems i keep hitting when i hand real work to claude code, codex and cursor.
 
-my own agent stack: [mcp-commonplace](https://github.com/boscofoulsham/mcp-commonplace) gives every ai agent i use one shared memory (a remote mcp server on cloudflare workers), and [markscheme](https://github.com/boscofoulsham/markscheme) runs the eval loops that score their work against real outcomes.
+**start here: the core of my own agent stack** (the rest of what i use is in the table below)
+
+- [mcp-commonplace](https://github.com/boscofoulsham/mcp-commonplace): one shared memory for every ai agent i use (a remote mcp server on cloudflare workers)
+- [operator-skills](https://github.com/boscofoulsham/operator-skills): agent skills for founder's-associate work, each one tested: does it trigger, does it help, is it safe to install
+- [markscheme](https://github.com/boscofoulsham/markscheme): the eval loops that score my agents' work against real outcomes
 
 every tool ships through a verification loop: independent review rounds, clean-room installs and mutation tests, repeated until no serious findings are left.
 
