@@ -7,6 +7,10 @@ hi, i'm bosco. i build small open-source tools for ai coding agents, for the pro
 - [markscheme](https://github.com/boscofoulsham/markscheme): the eval loops that score my agents' work against real outcomes
 - [write-like-me](https://github.com/boscofoulsham/write-like-me): makes my agents write like me and flags any fact i didn't give them
 - [hands-off](https://github.com/boscofoulsham/hands-off): my agents do every mundane step and hand me only what they can't
+- [scout](https://github.com/boscofoulsham/scout): the pipeline agent behind my outreach: watches companies, catches signals early, drafts, tracks follow-ups and never sends without me
+- [longrun](https://github.com/boscofoulsham/longrun): a long-running agent harness: a planner writes a contract for done, parallel workers build, and an independent evaluator decides what ships
+
+and for strategy work: [uk-expansion-dashboard](https://github.com/boscofoulsham/uk-expansion-dashboard), a live dashboard ranking 20 e-commerce markets on where a uk dtc brand should expand next
 
 every tool ships through a verification loop: independent review rounds, clean-room installs and mutation tests, repeated until no serious findings are left.
 
@@ -26,4 +30,4 @@ every tool ships through a verification loop: independent review rounds, clean-r
 
 most of my own outreach is run by ai agents. in their first two weeks they made some mistakes i'd rather they didn't, so every one of them is now a test: [outreach-evals](https://github.com/boscofoulsham/outreach-evals).
 
-elsewhere: [x](https://x.com/goldengoose98) · [linkedin](https://www.linkedin.com/in/boscodfoulsham)
+elsewhere: [linkedin](https://www.linkedin.com/in/boscodfoulsham)
