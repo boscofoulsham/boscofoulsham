@@ -5,7 +5,7 @@ hi, i'm bosco. i build small open-source tools for ai coding agents, for the pro
 - [mcp-commonplace](https://github.com/boscofoulsham/mcp-commonplace): one shared memory for every ai agent i use (a remote mcp server on cloudflare workers)
 - [operator-skills](https://github.com/boscofoulsham/operator-skills): agent skills for founder's-associate work, each one tested: does it trigger, does it help, is it safe to install
 - [markscheme](https://github.com/boscofoulsham/markscheme): the eval loops that score my agents' work against real outcomes
-- [hands-off](https://github.com/boscofoulsham/hands-off): a skill that tells my agents to do every step themselves and hand me only paying, big deletes and what the platform forbids, pre-filled to one click
+- [hands-off](https://github.com/boscofoulsham/hands-off): a skill that tells my agents to do every mundane step themselves and hand me only paying, big deletes and what the platform forbids, pre-filled to one click
 
 every tool ships through a verification loop: independent review rounds, clean-room installs and mutation tests, repeated until no serious findings are left.
 
