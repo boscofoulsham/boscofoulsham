@@ -6,10 +6,10 @@ hi, i'm bosco. i build small open-source tools for ai coding agents, for the pro
 - [operator-skills](https://github.com/boscofoulsham/operator-skills): agent skills for founder's-associate work, each one tested: does it trigger, does it help, is it safe to install
 - [markscheme](https://github.com/boscofoulsham/markscheme): the eval loops that score my agents' work against real outcomes
 - [write-like-me](https://github.com/boscofoulsham/write-like-me): makes my agents write like me and flags any fact i didn't give them
-- [hands-off](https://github.com/boscofoulsham/hands-off): my agents do every mundane step and hand me only what they can't
+- [hands-off](https://github.com/boscofoulsham/hands-off): ensures my agents handle all mundane steps in a workflow and only ask for me when they absolutely have to
 - [scout](https://github.com/boscofoulsham/scout): the pipeline agent behind my outreach: watches companies, catches signals early, drafts, tracks follow-ups and never sends without me
 - [longrun](https://github.com/boscofoulsham/longrun): a long-running agent harness: a planner writes a contract for done, parallel workers build, and an independent evaluator decides what ships
-- [app-taste](https://github.com/boscofoulsham/app-taste): a skill that makes my agents build screens that look designed, plus a checker that screenshots the result
+- [app-taste](https://github.com/boscofoulsham/app-taste): a skill that makes my agents build app screens that look designed, plus a checker that screenshots and tests the result
 
 every tool ships through a verification loop: independent review rounds, clean-room installs and mutation tests, repeated until no serious findings are left.
 
