@@ -6,7 +6,7 @@ hi, i'm bosco. i build small open-source tools for ai coding agents, for the pro
 - [operator-skills](https://github.com/boscofoulsham/operator-skills): agent skills for founder's-associate work, each one tested: does it trigger, does it help, is it safe to install
 - [markscheme](https://github.com/boscofoulsham/markscheme): the eval loops that score my agents' work against real outcomes
 - [write-like-me](https://github.com/boscofoulsham/write-like-me): makes my agents write like me and flags any fact i didn't give them
-- [hands-off](https://github.com/boscofoulsham/hands-off): my agents do every mundane step and hand me only what they can't, in one click
+- [hands-off](https://github.com/boscofoulsham/hands-off): my agents do every mundane step and hand me only what they can't
 
 every tool ships through a verification loop: independent review rounds, clean-room installs and mutation tests, repeated until no serious findings are left.
 
