@@ -10,8 +10,6 @@ hi, i'm bosco. i build small open-source tools for ai coding agents, for the pro
 - [scout](https://github.com/boscofoulsham/scout): the pipeline agent behind my outreach: watches companies, catches signals early, drafts, tracks follow-ups and never sends without me
 - [longrun](https://github.com/boscofoulsham/longrun): a long-running agent harness: a planner writes a contract for done, parallel workers build, and an independent evaluator decides what ships
 
-and for strategy work: [uk-expansion-dashboard](https://github.com/boscofoulsham/uk-expansion-dashboard), a live dashboard ranking 20 e-commerce markets on where a uk dtc brand should expand next
-
 every tool ships through a verification loop: independent review rounds, clean-room installs and mutation tests, repeated until no serious findings are left.
 
 | tool | what it does | try it |
@@ -29,5 +27,7 @@ every tool ships through a verification loop: independent review rounds, clean-r
 | [toolfix](https://github.com/boscofoulsham/toolfix) | a proxy that repairs broken tool calls from local models so coding agents stop stalling | `uvx toolfix` |
 
 most of my own outreach is run by ai agents. in their first two weeks they made some mistakes i'd rather they didn't, so every one of them is now a test: [outreach-evals](https://github.com/boscofoulsham/outreach-evals).
+
+and for strategy work: [uk-expansion-dashboard](https://github.com/boscofoulsham/uk-expansion-dashboard), a live dashboard ranking 20 e-commerce markets on where a uk dtc brand should expand next
 
 elsewhere: [linkedin](https://www.linkedin.com/in/boscodfoulsham)
