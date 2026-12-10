@@ -9,6 +9,7 @@ hi, i'm bosco. i build small open-source tools for ai coding agents, for the pro
 - [hands-off](https://github.com/boscofoulsham/hands-off): my agents do every mundane step and hand me only what they can't
 - [scout](https://github.com/boscofoulsham/scout): the pipeline agent behind my outreach: watches companies, catches signals early, drafts, tracks follow-ups and never sends without me
 - [longrun](https://github.com/boscofoulsham/longrun): a long-running agent harness: a planner writes a contract for done, parallel workers build, and an independent evaluator decides what ships
+- [app-taste](https://github.com/boscofoulsham/app-taste): a skill that makes my agents build screens that look designed, plus a checker that screenshots the result
 
 every tool ships through a verification loop: independent review rounds, clean-room installs and mutation tests, repeated until no serious findings are left.
 
@@ -21,7 +22,6 @@ every tool ships through a verification loop: independent review rounds, clean-r
 | [scratch-that](https://github.com/boscofoulsham/scratch-that) | checkpoints your working tree on every agent turn, with a one-command undo | `npx scratch-that` |
 | [mcp-same-page](https://github.com/boscofoulsham/mcp-same-page) | write your mcp servers once and sync them into every coding agent's config | `npx mcp-same-page` |
 | [skill-ab-eval](https://github.com/boscofoulsham/skill-ab-eval) | tells you whether an agent skill actually helps, with proper stats and a readme badge | `npx skill-ab-eval` |
-| [app-taste](https://github.com/boscofoulsham/app-taste) | a skill that makes agents build screens that look designed, plus a checker that screenshots the result | `npx app-taste` |
 | [popquiz-ai](https://github.com/boscofoulsham/popquiz-ai) | a pre-commit hook that asks you 3 questions about the diff your agent wrote | `npx popquiz-ai` |
 | [loop-breaker](https://github.com/boscofoulsham/loop-breaker) | a circuit breaker for agent loops: step, time, token and cost limits, plus loop detection | `pip install agent-loop-breaker` |
 | [toolfix](https://github.com/boscofoulsham/toolfix) | a proxy that repairs broken tool calls from local models so coding agents stop stalling | `uvx toolfix` |
